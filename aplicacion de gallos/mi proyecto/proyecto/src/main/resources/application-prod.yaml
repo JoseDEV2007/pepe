@@ -1,0 +1,18 @@
+server:
+  port: 9494
+
+spring:
+  jpa:
+    database: postgresql
+    show-sql: true         # ponlo en true si quieres ver los SQL en consola
+    hibernate:
+      ddl-auto: update     # crea/actualiza tablas automáticamente
+  datasource:
+    driver-class-name: org.postgresql.Driver
+    url: jdbc:postgresql://localhost:5432/Galpon   # 👈 aquí cambias el nombre de la BD
+    username: postgres
+    password: 123
+
+  threads:
+    virtual:
+      enabled: true

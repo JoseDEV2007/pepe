@@ -1,0 +1,8 @@
+spring:
+  datasource:
+    url: jdbc:postgresql://ep-soft-heart-aq2hbwcq-pooler.c-8.us-east-1.aws.neon.tech:5432/neondb?sslmode=require
+    username: neondb_owner
+    password: npg_m5AG6pKoSBkh
+  jpa:
+    hibernate:
+      ddl-auto: update
