@@ -15,4 +15,4 @@ jwt:
 
 app:
   cors:
-    allowed-origin: ${APP_CORS_ALLOWED_ORIGIN}
+    allowed-origin: ${APP_CORS_ALLOWED_ORIGIN:https://euphonious-cajeta-5980c1.netlify.app}
